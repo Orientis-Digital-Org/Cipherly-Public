@@ -47,13 +47,13 @@ export default function AboutPage() {
           </p>
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-1">
             <a
-              href="https://orientisdigital.com"
+              href="https://orientis.digital"
               target="_blank"
               rel="noreferrer"
               className="text-xs font-semibold text-amber-400 hover:text-amber-300 flex items-center gap-1.5"
             >
               <Globe className="w-3.5 h-3.5" />
-              <span>orientisdigital.com</span>
+              <span>orientis.digital</span>
             </a>
             <a
               href="mailto:orientisdigital.official@gmail.com"

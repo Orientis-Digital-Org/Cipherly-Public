@@ -43,7 +43,7 @@ export default function TermsPage() {
             <span className="text-amber-400">#</span> 1. Acceptance of Terms
           </h2>
           <p>
-            By downloading, installing, compiling, or interacting with Cipherly software binaries, source code, or the public web tools at <code className="text-amber-300 font-mono text-xs">cipherly.orientisdigital.com</code>, you agree to be bound by these Terms of Service.
+            By downloading, installing, compiling, or interacting with Cipherly software binaries, source code, or the public web tools at <code className="text-amber-300 font-mono text-xs">cipherly.orientis.digital</code>, you agree to be bound by these Terms of Service.
           </p>
         </section>
 

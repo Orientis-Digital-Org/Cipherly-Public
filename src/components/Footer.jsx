@@ -82,7 +82,7 @@ export default function Footer() {
                 <Mail className="w-4 h-4" />
               </a>
               <a
-                href="https://orientisdigital.com"
+                href="https://orientis.digital"
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-amber-400 hover:border-amber-500/40 transition-all"

@@ -61,7 +61,7 @@ export default function PrivacyPage() {
             <span className="text-amber-400">#</span> 1. Scope &amp; Architecture
           </h2>
           <p>
-            This Privacy Policy outlines how Orientis Digital (&ldquo;Orientis&rdquo;, &ldquo;we&rdquo;) treats data when you access the Cipherly public web portal (<code className="text-amber-300 font-mono text-xs">cipherly.orientisdigital.com</code>) or download Cipherly desktop and mobile binaries.
+            This Privacy Policy outlines how Orientis Digital (&ldquo;Orientis&rdquo;, &ldquo;we&rdquo;) treats data when you access the Cipherly public web portal (<code className="text-amber-300 font-mono text-xs">cipherly.orientis.digital</code>) or download Cipherly desktop and mobile binaries.
           </p>
           <p>
             Cipherly is engineered as a zero-trust cryptographic suite. Unlike conventional cloud services, Cipherly cannot decrypt, inspect, intercept, or restore your confidential data.
